@@ -13,8 +13,8 @@ schedule: "2x per week, Tue and Thu 09:00"
 
 ## What to publish here
 
-Short problem-stage observations from delivery work, written for the CTO
-persona — one concrete mechanism per post, no listicles. Repurposing a blog
+Short problem-stage observations from the shop floor, written for the operations
+director persona — one concrete mechanism per post, no listicles. Repurposing a blog
 post is fine when it compresses to one idea; linking the blog in the first
 comment, not the body.
 

@@ -74,7 +74,7 @@ numbers out loud, and `client-health-review`, which reports every stub still emp
 
 ```yaml
 ---
-opportunity: acme-industrial--platform-migration--2026-07
+opportunity: acme-industrial--supervisor-training--2026-07
 result: won                     # won | lost | no_decision | declined_by_us
 decided: 2026-09-12
 value: 32000
@@ -124,17 +124,17 @@ Schema and field rules: `docs/WORKSPACE.md`, section "Proof record".
 
 ```yaml
 ---
-client: northwind-logistics
+client: acme-industrial
 client_public: false
 quote_approved: false
 usable_publicly: false
-service: platform-migration
-icp: mid-market-logistics
+service: supervisor-training
+icp: mid-market-manufacturing
 engagement_type: project
 period: 2026-09..2026-11
 metrics: []
 reference_call_ok: false
-source_opportunity: acme-industrial--platform-migration--2026-07
+source_opportunity: acme-industrial--supervisor-training--2026-07
 created: 2026-09-12
 updated: 2026-09-12
 ---
@@ -162,8 +162,8 @@ Each metric needs a label, before, after, and `verified`:
 
 ```yaml
 metrics:
-  - { label: "Deployment lead time", before: "6 weeks", after: "4 days", verified: true }
-  - { label: "Services on automated regression", before: "0", after: "9", verified: true }
+  - { label: "Average days until a new supervisor runs a shift alone", before: "85", after: "36", verified: true }
+  - { label: "Shift supervisors who completed the programme", before: "0 of 24", after: "24 of 24", verified: true }
 ```
 
 Rules:

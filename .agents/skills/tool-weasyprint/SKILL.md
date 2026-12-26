@@ -133,7 +133,7 @@ uv run --with markdown --with weasyprint python3 \
   .agents/skills/tool-weasyprint/examples/proposal-acme-b2bforce.md
 ```
 
-It renders to five A4 pages — cover plus four content pages, about 1,900 words — and
+It renders to five A4 pages — cover plus four content pages, about 1,500 words — and
 exercises every section `sales-proposal` requires, a three-option pricing table with
 the recommended row highlighted, an approved client quote, and an anonymized second
 proof point.

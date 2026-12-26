@@ -60,7 +60,7 @@ roughly twice the rate of 20-page documents. The validator enforces only the
 ceiling: it fails above 3,000 words.
 
 Shorter is not a problem. The worked example in `tool-weasyprint` lands at about
-1,900 words over five pages including the cover, and it covers every required
+1,500 words over five pages including the cover, and it covers every required
 section. Never pad a proposal to reach a page count — that is the failure mode this
 rule exists to prevent.
 
@@ -210,16 +210,16 @@ Frontmatter:
 
 ```yaml
 ---
-opportunity: acme-industrial--platform-migration--2026-07
+opportunity: acme-industrial--supervisor-training--2026-07
 account: acme-industrial
-service: platform-migration
+service: supervisor-training
 icp: mid-market-manufacturing
-persona: cto-mid-market
+persona: operations-director-mid-market-manufacturing
 price_model: project            # must match service_type
 currency: EUR
 proof_refs:
-  - northwind-release-automation
-  - anonymized-manufacturer-migration
+  - northwind-supervisor-programme
+  - anonymized-food-manufacturer-programme
 proof_needed: false
 status: draft                   # draft | sent | withdrawn
 generated_at: 2026-07-25

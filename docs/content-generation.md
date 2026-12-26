@@ -195,7 +195,7 @@ with quotes and proposed fixes. Only a human may waive a pass — `waived` plus
 
 ```yaml
 ---
-draft: why-your-monthly-release-still-takes-a-weekend
+draft: train-shift-supervisors-without-stopping-production
 round: 2
 factcheck: pass        # pending | pass | revise | waived
 consistency: pass

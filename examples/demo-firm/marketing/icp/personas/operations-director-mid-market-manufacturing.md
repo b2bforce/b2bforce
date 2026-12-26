@@ -1,52 +1,53 @@
 ---
 fixture: true
-name: CTO at a mid-market logistics operator
-icp: mid-market-logistics
+name: Operations Director at a mid-market manufacturer
+icp: mid-market-manufacturing
 seniority_level: executive
-department: Engineering
+department: Operations
 decision_role: economic_buyer
 ---
 
-# Persona — CTO, mid-market logistics operator
+# Persona — Operations Director, mid-market manufacturer
 
 ## Who they are
 
-Runs an engineering team of 8 to 40, reports to the COO or CEO, and owns both the
-roadmap and uptime. Came up through engineering and still reads pull requests.
-Between five and fifteen years at the company, so the platform's history is
-personal.
+Runs one to three plants, reports to the CEO, and answers for output, delivery dates,
+and the people on shift. Often started as a production or process engineer and still
+walks the floor most days. Between five and fifteen years at the company, so they
+promoted many of the supervisors themselves.
 
 ## What they are accountable for
 
-Shipping the roadmap the business agreed to, and not being the reason a shipper
-leaves. Those two pull against each other every release weekend, which is where this
-service enters the conversation.
+Orders leaving on time, and shifts that are staffed by someone who can run them.
+Those two pull against each other every time a training day is planned, which is where
+this service enters the conversation.
 
 ## What they judge success by
 
-Whether their two senior engineers are working on the roadmap instead of regression,
-and whether they can take a week off during a release cycle without arranging cover.
+Whether a shift runs without a phone call to one of the two people who know
+everything, and whether either of those two can take a fortnight off.
 
 ## How they buy
 
-Reactive, and fast once a trigger has fired. They will not run a formal RFP at this
+Reactive, and fast once a trigger has fired. They will not run a formal tender at this
 size, but they will ask for a reference call with someone who had the same problem.
 They read the scope boundaries before the price.
 
 ## Objections in their words
 
-- "I have budget for people, not for consultants."
-- "How is this different from the pipeline my team could build in a quiet month?"
+- "I can't take six supervisors off the floor for a day."
+- "How is this different from the course we sent people on last year?"
 - "What happens when you leave?"
 
 ## What convinces them
 
-A named engagement at a comparable operator, the handover mechanism stated
-concretely, and an honest out-of-scope list. A proposal that promises a defect-rate
-percentage reads as a vendor who does not understand where the number comes from.
+A named programme at a comparable plant, a rota they can check against their own shift
+plan, and an honest out-of-scope list. A proposal that promises an output percentage
+reads as a vendor who does not know what else moves output.
 
 ## Where they are reachable
 
-Industry operations conferences, peer conversations with other logistics CTOs, and
-long-form writing that names the weekend release problem specifically. Not
-responsive to cold sequences that open with a generic efficiency claim.
+Trade fairs and regional manufacturing associations, conversations with other
+operations directors, and long-form writing that names the cancelled training day
+specifically. Not responsive to cold sequences that open with a generic leadership
+claim.

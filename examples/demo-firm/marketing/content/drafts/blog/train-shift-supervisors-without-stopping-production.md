@@ -1,136 +1,150 @@
 ---
 fixture: true
-idea: blog_post--problem--why-your-monthly-release-still-takes-a-weekend
+idea: blog_post--problem--train-shift-supervisors-without-stopping-production
 content_type: blog_post
 buying_stage: problem
-service: platform-migration
-icp: mid-market-logistics
-persona: cto-mid-market-logistics
-target_keyword: release process automation logistics platform
+service: supervisor-training
+icp: mid-market-manufacturing
+persona: operations-director-mid-market-manufacturing
+target_keyword: shift supervisor training
 language: en
-proof_refs: [northwind-release-automation]
+proof_refs: [northwind-supervisor-programme]
 generated_at: 2026-07-16
 ---
 
-# Why your monthly release still takes a weekend when you already have CI
+# How to train shift supervisors without stopping production
 
-CI running your tests and your release being automated are different things. Most
-mid-market logistics teams have the first and assume it delivers the second. The
-weekend survives because CI never replaced the manual regression pass — it runs
-beside it, and a human still decides whether the release is safe to ship. That
-decision, not the test run, is what takes the weekend.
+Split the training into 90-minute sessions and take two supervisors at a time from the
+same shift, while the others cover their lines. Bring the trainer to every shift,
+nights included, and keep a spare slot for sessions that have to move. Between
+sessions, supervisors practise on their own lines. Nobody needs a full day away.
 
-## The part CI did not take over
+## Why the training day keeps getting cancelled
 
-When a platform grows one service at a time, the regression pass grows with it as a
-human activity. Someone opens the dispatch board and checks that yesterday's orders
-still route. Someone prices a shipment by hand and compares it to last month's
-invoice. Someone confirms that the warehouse integration still acknowledges a pick.
+A training day asks for all your supervisors at once, usually on the day shift, for
+eight hours. If only another supervisor can stand in, that person is booked on the same
+course. So the day moves to a quieter week. That week
+brings a rush order or two people off sick, and the day moves again.
 
-None of these were written down as tests, because each one started as a sensible
-thing to check once. CI arrives later and covers the code that was easiest to test:
-unit tests on rating logic, maybe a smoke test on the API. It does not cover the
-three checks above, so the checks stay manual, and the release stays tied to whoever
-performs them.
+Meanwhile, new supervisors learn by asking whoever has done the job longest. You can
+check how far this has gone in your plant: for the next five shifts, write down who
+gets called when something goes wrong. If the same two names fill the list, those are
+the two people you can least afford to send on a course, and nobody is being trained to
+take the calls instead.
 
-You can tell this is the situation when the release calendar is planned around
-public holidays rather than around business need. A team whose release genuinely runs
-itself does not care which weekend it is.
+## Decide how many supervisors a shift can spare
 
-## Three things the manual pass is actually protecting
+Before you choose any course content, walk each shift and ask which lines one
+supervisor can watch alongside their own, and for how long. With six supervisors on a
+shift, test whether the other four can cover for two. With three on a shift, plan on one
+at a time and accept that the programme will take longer.
 
-What the weekend buys you is exactly what has to be replaced. In this segment it is
-almost always the same three things.
+Then rule out the hours that never work: the first and last hour of the shift, because
+of handover, and any planned changeover. Look for two clear hours in between. A
+90-minute session fits there, with time to hand over the line and walk back.
 
-**Commercial correctness.** Rating and invoicing errors do not fail loudly. They
-produce plausible numbers that reach a customer. A unit test on the rating function
-does not catch a misconfigured tariff table, and the person doing the manual pass
-knows what last month's invoice should look like.
+Write down who covers which line in each session, by name, at least two days ahead.
+"Someone will keep an eye on it" is how a session gets cancelled at five to nine.
 
-**Cross-service order.** Dispatch, warehouse, and billing are separate services that
-agree on the shape of an order. The manual pass is the only place where all three are
-exercised together, which is why it takes a weekend rather than an afternoon.
+## An example rota for shift supervisor training
 
-**Reversibility.** There is no rollback path, so the manual pass is functioning as
-the last chance to catch a problem before it becomes an incident someone fixes
-forward at 22:00 on a Sunday.
+This is an example, not a client's rota. The plant runs three fixed shifts with six
+supervisors on each, 18 in total. A shift can spare two of them at once. Each training
+module takes two weeks.
 
-Any plan that automates the tests but leaves the third one manual will not retire the
-weekend. The team will keep the manual pass as insurance, correctly, and now they
-maintain two processes instead of one.
+| Shift | Pair 1 | Pair 2 | Pair 3 | Spare slot |
+|-------|--------|--------|--------|------------|
+| Early, 06:00–14:00 | Week 1, Mon 09:00 | Week 1, Tue 09:00 | Week 1, Wed 09:00 | Week 1, Thu 09:00 |
+| Late, 14:00–22:00 | Week 1, Mon 16:00 | Week 1, Tue 16:00 | Week 1, Wed 16:00 | Week 1, Thu 16:00 |
+| Night, 22:00–06:00 | Week 2, Mon 23:30 | Week 2, Tue 23:30 | Week 2, Wed 23:30 | Week 2, Thu 23:30 |
 
-## Why "we'll do it in a quiet quarter" does not happen
+Three pairs on three shifts make nine sessions per module. One trainer can run them
+all, because the night sessions have a week of their own.
 
-Every CTO in this position has a version of this plan, and it has usually been in
-place for two or three quarters. The reason it does not land is not discipline. It is
-that the work has to be done by the two people who already run every release, and
-those two are the constraint on the roadmap as well.
+Keep the spare slot even when the plan looks tight. When a pair has to stay on the line, its
+session moves to Thursday of the same week. If two pairs drop out, use the Friday as
+well. Without a spare slot, the session is lost or pushed into the next module, and by
+the third module you are back to looking for a quiet week.
 
-So the automation work competes with the roadmap for the same two calendars, and the
-roadmap wins, because the roadmap has a customer attached to it. Meanwhile the
-dependency on those two engineers grows, and at some point one of them takes a call
-from a recruiter.
+With the handover and the walk, each supervisor is away for two hours per module, so one
+module takes 36 supervisor-hours (18 × 2). Six modules take 12 weeks and 216
+supervisor-hours, which is 12 hours per person. A single eight-hour training day for all
+18 would take 144. The rota takes 72 supervisor-hours more, and in return four of the
+six supervisors stay on the floor during every session.
 
-That is the real cost, and it is not on the release calendar anywhere.
+If your crews change shifts every week, plan by crew instead of by clock. In a simple
+early, late, night rotation, each crew works nights one week in three, so you can train
+it in one of the other two.
 
-## What replacing it looks like in practice
+## Use the two weeks between sessions
 
-The sequencing matters more than the tooling. Automate the commercially dangerous
-paths first — rating, invoicing, dispatch — because they are the reason the pass
-exists. Build the rollback path before you retire anything, because rollback is what
-lets the team stop treating the manual pass as insurance. Then run two real releases
-on the new pipeline while the old process is still available.
+Keep each module to one skill, such as running a shift handover or correcting an
+operator without starting an argument. The other modules can cover stopping and
+restarting a line, planning cover, handling a conflict and training a new operator.
+Explain the skill, try it out in the room, then give each supervisor a task for their
+own shift.
 
-Running those two releases together, rather than delivering a document, is usually
-what decides whether the change survives contact with the team's next busy month.
-<!-- S2 -->
+After a session on handover, the task could be to run the next five handovers from the
+same one-page list. A coach watches one of them for 20 minutes and says straight
+afterwards what to change. Nobody leaves the line for this. For 18 supervisors it takes
+six hours of coaching per module, or 36 hours over six modules. The trainer can't do all
+of it, because in week 2 of the rota they work nights, so plan for a second coach from the
+start.
 
-We did exactly this at Northwind Logistics, a mid-market freight operator with 9
-services in the release. Deployment lead time went from 6 weeks to 4 days, all 9
-services now run regression on every pull request, and the weekend release window has
-not been used since. Their CTO put the outcome more plainly than we would: <!-- S1 -->
+## Name your own coach in week 1
 
-> "We stopped planning releases around public holidays."
-> — Anna Kowalska, CTO, Northwind Logistics <!-- S1 -->
+You will promote someone else next year. If only an outside trainer can run the
+programme, that person waits until you sign another contract.
 
-What we did not promise them, and would not promise you, is a defect-rate figure.
-That depends on how your team writes code after we leave. The mechanism is what can
-be committed to: which checks must pass, running automatically, on every change.
-<!-- S3 -->
+So choose a coach from your own staff at the start. They sit in on the first modules, lead
+later ones with the trainer watching, and then run sessions alone. Leading sessions while
+the trainer is still there to watch is usually what decides whether the programme carries
+on. Prepare two coaches if you can, because one resignation or one long absence is enough
+to stop a programme that depends on a single person. <!-- S2 -->
+
+## What happened at Northwind Packaging
+
+Northwind has about 420 employees, and its main plant runs three shifts. In the third
+quarter of 2025 it planned 12 supervisor training sessions and cancelled nine. In
+October our firm, Ferrymark Training, started six modules there on all three shifts, in
+groups of two or three from the same shift. Northwind's own training coordinator took
+over the sessions in March. In the first quarter of 2026 the company planned 27 sessions
+and cancelled one. A session moved to its spare slot counts as held. <!-- S1 -->
+
+All 24 supervisors at the plant completed the programme. New supervisors were signed
+off to run a shift alone after 36 days on average, down from 85. Treat that as an early
+sign: the averages cover only three people promoted in November 2025 and four promoted
+in the year before the programme, and those three were signed off before they had
+finished all six modules. <!-- S1 -->
+
+> "We stopped planning training around quiet weeks that never came."
+> — Anna Kowalska, Operations Director, Northwind Packaging <!-- S1 -->
+
+Northwind did not measure the effect on output or scrap, and we do not promise a figure
+for either. Both also depend on orders, machines and staffing. <!-- S1, S3 -->
 
 ## FAQ
 
-### Does this mean our CI setup was wrong?
+### Do night-shift supervisors need their own sessions?
 
-No. It means CI covered the code and not the release decision. The existing pipeline
-is usually the right foundation, and most of this work extends it rather than
-replacing it.
+Yes, if your shifts are fixed. Asking night supervisors to come in during the day costs
+them sleep and costs you overtime. At night there are also fewer people on site to ask
+for help, so they need the training at least as much as the day shift does. If crews
+rotate, train each one in a week when it is not on nights.
 
-### Can we do this one service at a time?
+### What if a shift can spare only one supervisor at a time?
 
-Yes, and you should. Start with the services where a defect has commercial
-consequences. The manual pass shrinks in proportion, so the weekend gets shorter
-before it disappears.
+Train them one at a time and slow down. In the example above, that means 18 sessions per
+module instead of nine. Allow four weeks for each module, or bring in a second trainer.
 
-### How long does the manual process stay as a fallback?
+### When does this not work?
 
-Until two releases have shipped on the new pipeline and the rollback path has been
-used at least once deliberately. Retiring it before that is how teams end up
-reinstating it.
-
-### What if our platform is genuinely unusual?
-
-The dispatch and rating domain often is. The release process rarely is. If the
-constraint turns out to be an architecture decision you have not made yet,
-automating around it is the wrong order of work, and that is worth finding out in a
-conversation rather than in an engagement.
+When shifts run short of people every week. The rota depends on cover, and if there is
+none, sessions will be cancelled whatever their length. Fix the staffing first.
 
 ## Where to start this week
 
-Time your next release honestly: how long each manual check takes, who performs it,
-and which ones would have caught a real defect in the last six months. That list is
-the scope of the problem, and you can produce it without hiring anyone.
-
-If the list has more than five items on it and both names next to them are the same
-two engineers, that is the point at which teams in this segment usually stop planning
-to do it in a quiet quarter.
+Take the last four supervisor training sessions you planned and write down whether each
+was held, moved or cancelled, and why. Then pick one shift and ask its supervisors which
+two hours next week two of them could be away, and who would watch their lines. If they
+can give you a time and names, you have the first session of your own rota.

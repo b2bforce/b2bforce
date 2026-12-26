@@ -1,29 +1,29 @@
 ---
 fixture: true
-firm: Ferrymark Systems
+firm: Ferrymark Training
 website: https://example.com/ferrymark
-industry: Software delivery consultancy
+industry: Shop-floor leadership training for manufacturers
 headcount: 14
 content_language: en
 updated: 2026-07-20
 ---
 
-# Firm Profile — Ferrymark Systems
+# Firm Profile — Ferrymark Training
 
-A fictional 14-person platform delivery consultancy, used as the demo firm for this
-repo. See [examples/README.md](../../README.md) before reading further.
+A fictional 14-person training firm, used as the demo firm for this repo. See
+[examples/README.md](../../README.md) before reading further.
 
 ## What we do
 
-We take mid-market logistics platforms off manual release processes. Two engagement
-shapes: a fixed-scope platform migration project, and a smaller support retainer for
-teams that want the pipeline maintained after handover.
+We train newly promoted shift supervisors in manufacturing plants, on their own
+shifts, so that production does not stop for it. Two engagement shapes: a fixed-scope
+training programme, and a smaller support retainer for clients whose own coach has
+taken the programme over.
 
-We sell one service in this demo — `platform-migration` — because one service is
+We sell one service in this demo — `supervisor-training` — because one service is
 enough to show how the workflows chain.
 
-We do not take on greenfield product builds, and we do not do staff augmentation by
-the seat.
+We do not run open classroom courses, and we do not supply interim supervisors.
 
 ## Positioning
 
@@ -31,8 +31,8 @@ Worked statement: [`firm/positioning/all.md`](positioning/all.md).
 
 ## Who we sell to
 
-Mid-market logistics and freight operators in the EU, 200–800 employees, with an
-in-house engineering team of 8 to 40. Primary ICP: `mid-market-logistics`.
+Manufacturers in the EU with 200–800 employees and two or three shifts. Primary ICP:
+`mid-market-manufacturing`.
 
 ## How work reaches us
 
@@ -42,9 +42,10 @@ channel rather than the default one.
 
 ## Delivery model
 
-A principal is on every engagement four days a week for its duration. No junior
-staffing behind a senior name, and no handoff to a second team after signature.
-This constrains how many engagements run in parallel, which is a deliberate trade.
+The trainer who walks the floor before the programme also runs the sessions and the
+handover. No junior staffing behind a senior name, and no second team after
+signature. This limits how many programmes run in parallel, which is a deliberate
+trade.
 
 ## Language and tone
 

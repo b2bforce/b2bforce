@@ -137,14 +137,14 @@ materialize "${FIRM_SRC}" "${FIRM_TMP}"
 
 echo "Workspace gates (single-brand, ${FIRM_SRC}):"
 run_check "${FIRM_TMP}" "content readiness" bash scripts/validate-content-readiness.sh \
-  "platform-migration" "mid-market-logistics" "cto-mid-market-logistics"
+  "supervisor-training" "mid-market-manufacturing" "operations-director-mid-market-manufacturing"
 run_check "${FIRM_TMP}" "content ideas" bash scripts/validate-content-ideas.sh
 run_check "${FIRM_TMP}" "content draft" bash scripts/validate-content-draft.sh \
-  "${FIRM_TMP}/marketing/content/drafts/blog/why-your-monthly-release-still-takes-a-weekend.md"
+  "${FIRM_TMP}/marketing/content/drafts/blog/train-shift-supervisors-without-stopping-production.md"
 run_check "${FIRM_TMP}" "content draft (--reviewed: sources + review passes)" bash scripts/validate-content-draft.sh \
-  --reviewed "${FIRM_TMP}/marketing/content/drafts/blog/why-your-monthly-release-still-takes-a-weekend.md"
+  --reviewed "${FIRM_TMP}/marketing/content/drafts/blog/train-shift-supervisors-without-stopping-production.md"
 run_check "${FIRM_TMP}" "proposal" bash scripts/validate-proposal.sh \
-  "${FIRM_TMP}/sales/opportunities/northwind-logistics--platform-migration--2026-05/proposal.md"
+  "${FIRM_TMP}/sales/opportunities/northwind-packaging--supervisor-training--2026-05/proposal.md"
 run_check "${FIRM_TMP}" "client account" bash scripts/validate-account.sh
 run_check "${FIRM_TMP}" "pdca cycle" bash scripts/validate-pdca-cycle.sh \
   "${FIRM_TMP}/pdca/content-to-pipeline/cycles/2026-W29--buyer-question-coverage.md"

@@ -86,8 +86,8 @@ updated: YYYY-MM-DD
 | ID | Claim (as it may appear) | Source | Excerpt (≤ 25 words) | Type | Tier | Accessed |
 |----|--------------------------|--------|----------------------|------|------|----------|
 | S1 | … | https://… | "…" | primary | T1 | YYYY-MM-DD |
-| S2 | … | northwind-release-automation | "…" | proof | — | YYYY-MM-DD |
-| S3 | … | firm/services/platform-migration.md | "…" | workspace | — | YYYY-MM-DD |
+| S2 | … | northwind-supervisor-programme | "…" | proof | — | YYYY-MM-DD |
+| S3 | … | firm/services/supervisor-training.md | "…" | workspace | — | YYYY-MM-DD |
 | S4 | … | S1, S5 | — | derived | — | YYYY-MM-DD |
 
 ## Unsupported

@@ -66,9 +66,9 @@ Frontmatter:
 ---
 account: acme-industrial
 account_public: false
-service: platform-migration
+service: supervisor-training
 icp: mid-market-manufacturing
-persona: cto-mid-market
+persona: operations-director-mid-market-manufacturing
 source: inbound | referral | outbound | rfp | existing_client
 opened: 2026-07-25
 updated: 2026-07-25

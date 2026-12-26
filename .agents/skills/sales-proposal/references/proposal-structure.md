@@ -11,14 +11,14 @@ above 3,000.
 brief. Include the quote.
 
 ```markdown
-Your team ships every release behind a week of manual regression testing, and bugs
-still reach production.
+You have cancelled supervisor training three times this year, because nobody can
+leave the line.
 
-> "My team is spending Fridays on it instead of the new platform."
+> "My two best people spend their shifts answering questions."
 
-Three consequences you named: the platform roadmap has slipped two quarters,
-Friday overtime is driving attrition on a four-person team, and the last
-production incident cost a week of engineering time to unwind.
+Three consequences you named: new supervisors take most of a quarter before they run
+a shift alone, the same two people cover every gap, and one of them has asked to
+step down.
 ```
 
 No firm introduction here. The buyer knows who they are talking to and does not
@@ -30,16 +30,16 @@ need the founding story before their own problem.
 Three to five, each observable.
 
 ```markdown
-- Releases ship on a fixed weekly slot without a war room.
-- Regression runs in under 30 minutes, automated, on every pull request.
-- Your team can explain and change the pipeline without us.
+- Every shift supervisor has completed the programme without a line stopping for it.
+- Sessions that have to move are held in a spare slot the same week.
+- Your own coach can train the next new supervisor without us.
 ```
 
 The third one matters more than firms expect. Buyers of professional services are
 choosing between vendors who leave capability behind and vendors who leave
 dependency, and saying which one you are is a differentiator.
 
-Never state an outcome as a number the firm cannot control. "Reduce defects by
+Never state an outcome as a number the firm cannot control. "Reduce scrap by
 40%" is a proof claim about the future and needs the same evidence as a past
 result — which does not exist. State the mechanism instead.
 
@@ -69,11 +69,11 @@ List the adjacent work a reasonable client would assume is included, and say it 
 not. Vague exclusions do not protect anyone.
 
 ```markdown
-- Application code changes outside the release pipeline.
-- Cloud infrastructure cost optimization.
-- Migration of the two legacy services scheduled for decommission.
-- On-call coverage or production incident response.
-- Training beyond the two handover sessions in Scope.
+- Technical machine training for operators.
+- Recruiting supervisors, or standing in for an empty post.
+- Shift-pattern design, pay, and grading.
+- The maintenance team, which has its own team leads.
+- Training beyond the 12 supervisors named in Scope.
 ```
 
 Most firms deliver unbilled out-of-scope work every month, and a large share never
@@ -86,10 +86,10 @@ to agree now than to argue later.
 timeline or price if unmet.
 
 ```markdown
-- A named technical contact is available for up to 4 hours per week.
-- We get repository and CI access in week 1.
-- The staging environment mirrors production configuration.
-- Security review, if required, starts before week 3.
+- A named internal coach is available for up to 4 hours per week.
+- We get floor access on every shift and the current shift plan in week 1.
+- Cover names are confirmed two working days before each session.
+- Works council approval, if required, is in place before week 3.
 ```
 
 Each assumption is a fact you would otherwise discover mid-engagement, when it is
@@ -115,16 +115,16 @@ Only from `workspace/firm/proof/{slug}.md` records listed in `proof_refs`.
 Respecting the record flags:
 
 ```markdown
-**Release automation for a logistics platform** (named client, public)
-Northwind Logistics cut deployment lead time from six weeks to four days across
-nine services. Regression moved from manual to automated on every pull request.
+**Supervisor programme at a packaging plant** (named client, public)
+At Northwind Packaging all 24 shift supervisors completed the programme. New
+supervisors run a shift alone after 36 days on average, down from 85.
 
-> "We stopped planning releases around holidays."
-> — Anna Kowalska, CTO, Northwind Logistics
+> "We stopped planning training around quiet weeks that never came."
+> — Anna Kowalska, Operations Director, Northwind Packaging
 
-**A mid-market manufacturer** (anonymized at the client's request)
-Same pattern in a regulated environment: 14 services, manual QA gate removed,
-release cadence weekly within one quarter.
+**A mid-market food manufacturer** (anonymized at the client's request)
+Same pattern under stricter hygiene rules: 14 supervisors on two shifts, sessions led
+by the client's own coach within one quarter.
 ```
 
 Rules:
@@ -144,11 +144,11 @@ One table. Mark the recommended option.
 ```markdown
 | Option | Scope | Investment | Timeline |
 |--------|-------|-----------:|----------|
-| Pipeline only | Scope items 1–3 | 24,000 EUR | 6 weeks |
-| **Pipeline + handover (recommended)** | Scope items 1–5 | 32,000 EUR | 8 weeks |
-| Pipeline + handover + 3-month support | All Scope items, plus support retainer | 32,000 EUR + 3,500 EUR/month | 8 weeks + 3 months |
+| Modules only | Scope items 1–3 | 24,000 EUR | 9 weeks |
+| **Modules + coach handover (recommended)** | Scope items 1–5 | 32,000 EUR | 12 weeks |
+| Modules + coach handover + 3-month support | All Scope items, plus support retainer | 32,000 EUR + 3,500 EUR/month | 12 weeks + 3 months |
 
-Payment: 40% on start, 40% at week 4, 20% on handover.
+Payment: 40% on start, 40% at week 6, 20% on handover.
 Valid until: 2026-08-31.
 Day rate for approved changes: 900 EUR.
 ```
@@ -173,7 +173,7 @@ One action, dated, small.
 
 ```markdown
 A 30-minute call on or before 5 August to confirm scope and start date. If the
-pipeline-only option is enough, reply and we send the agreement this week.
+modules-only option is enough, reply and we send the agreement this week.
 ```
 
 Not "let us know your thoughts" — that puts the work of deciding what happens next

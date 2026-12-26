@@ -1,38 +1,39 @@
 ---
 fixture: true
-title: Why your monthly release still takes a weekend when you already have CI
+title: How to train shift supervisors without stopping production
 content_type: blog_post
 buying_stage: problem
 status: generated
 language: en
-service: platform-migration
-icp: mid-market-logistics
-persona: cto-mid-market-logistics
-target_keyword: release process automation logistics platform
-buyer_question: We already run CI, so why does every release still cost us a weekend?
+service: supervisor-training
+icp: mid-market-manufacturing
+persona: operations-director-mid-market-manufacturing
+target_keyword: shift supervisor training
+buyer_question: How do we train our shift supervisors when nobody can leave the line?
 hook_type: problem
 unique_angle: >-
-  CI running is not the same as a release being automated. The weekend survives
-  because the manual regression pass was never the part CI replaced.
-proof_source: northwind-release-automation
-next_action: Read the draft and decide whether the FAQ section needs a fourth question.
+  Training gets cancelled because a training day needs every supervisor at once. Plan
+  it from the cover each shift can spare, and it fits inside normal production.
+proof_source: northwind-supervisor-programme
+next_action: Published 17 July. Write the ideas for the two questions the W29 cycle left uncovered.
 recommended_next_skill: marketing-content-blog-post
 research_mode: dry_run
 ---
 
 # Idea
 
-The buyer has CI, believes that means releases are automated, and still loses a
-weekend a month. The gap is that CI runs tests while a human still decides whether
-the release is safe. Naming that distinction is the whole value of the post.
+The buyer has planned supervisor training several times and cancelled it each time,
+because the line comes first. They think they need a quieter month. What they need is
+a rota that takes two people at a time off one shift, with named cover and a spare
+slot. Showing that rota is the whole value of the post.
 
 ## Why this idea
 
-Every discovery call in this segment includes some version of "we already have
-GitHub Actions". Answering it in public saves the first ten minutes of the call and
-qualifies out teams whose problem is something else.
+Discovery calls in this segment keep coming back to "we can't take them off the
+floor". Answering it in public saves the first ten minutes of the call and qualifies
+out plants whose problem is staffing.
 
 ## What it must not do
 
-Do not promise a defect-rate number, and do not use any client figure that is not in
-`firm/proof/northwind-release-automation.md`.
+Do not promise an output or scrap number, and do not use any client figure that is not
+in `firm/proof/northwind-supervisor-programme.md`.

@@ -1,21 +1,21 @@
 ---
 fixture: true
-client: northwind-logistics
+client: northwind-packaging
 client_public: false
 quote_approved: false
 usable_publicly: false
-service: platform-migration
-icp: mid-market-logistics
+service: supervisor-training
+icp: mid-market-manufacturing
 engagement_type: project
 period: 2026-06..2026-09
 metrics: []
 reference_call_ok: false
-source_opportunity: northwind-logistics--platform-migration--2026-05
+source_opportunity: northwind-packaging--supervisor-training--2026-05
 created: 2026-06-15
 updated: 2026-06-15
 ---
 
-# Warehouse cutover — stub
+# Second-plant programme — stub
 
 Created by `sales-outcome-log` when the deal was won on 2026-06-15. This is a stub
 and it is meant to look like this: flags `false`, `metrics` empty.
@@ -26,9 +26,10 @@ verified.
 
 ## What must happen to fill this
 
-The 2026-Q3 review is the moment: cutover duration, order-processing downtime, and
-whether the manual reconciliation step was retired are all on the table there. When
-Anna confirms them from Northwind's records, run `sales-outcome-log` in `fill` mode
-and set `verified: true` per metric — never before a human has confirmed it.
+The 2026-Q3 review on 7 October is the moment, two days after the third shift opens:
+how many supervisors completed the programme, how many sessions were cancelled, and
+whether the new shift opened with its own supervisors are all on the table there.
+When Anna confirms them from Northwind's records, run `sales-outcome-log` in `fill`
+mode and set `verified: true` per metric — never before a human has confirmed it.
 
 Until then this record cannot be cited by anything.

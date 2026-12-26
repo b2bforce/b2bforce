@@ -1,62 +1,64 @@
 ---
 fixture: true
-name: Mid-market EU logistics and freight operators
-industry: Logistics, freight forwarding, third-party warehousing
-company_size: 200-800 employees, 8-40 in-house engineers
+name: Mid-market EU manufacturers with two or three shifts
+industry: Manufacturing — packaging, food, components, building products
+company_size: 200-800 employees, two or three shifts
 buying_mode: reactive
-service: platform-migration
+service: supervisor-training
 ---
 
-# ICP — Mid-market EU logistics operators
+# ICP — Mid-market EU manufacturers
 
 ## Segment
 
-EU freight and logistics operators running a platform they built themselves, usually
-over eight to fifteen years. Dispatch, rating, and invoicing are in the same system.
-Engineering reports to a CTO or Head of Platform who is also responsible for uptime.
+EU manufacturers with one to three plants running two or three shifts. Shift
+supervisors are promoted from the line. An operations director is responsible for
+output and for the people who run the shifts, and HR is a small team that organises
+training but cannot free anyone to attend it.
 
 ## Why they buy
 
-`buying_mode: reactive`. They move when the release process has already cost them
-something visible: a defect that reached invoicing, a roadmap commitment missed two
-quarters running, or the resignation of one of the two people who can run a release.
-Messaging that leads with strategic upside does not land here. Messaging that names
-the weekend and the two-person dependency does.
+`buying_mode: reactive`. They move when untrained supervisors have already cost them
+something visible: a shift that could not be staffed, a customer complaint traced to a
+bad handover, or the resignation of one of the two people everyone relies on.
+Messaging that leads with leadership development does not land here. Messaging that
+names the cancelled training day and the two-person dependency does.
 
 ## Pain points
 
 | Pain | Consequence | Current workaround |
 |------|-------------|--------------------|
-| Monthly release needs a manual regression pass | Two senior engineers lose a weekend a month; roadmap slips | Release calendar planned around public holidays |
-| Rating and invoicing defects reach production | Manual invoice corrections, credibility damage with shippers | A second manual review pass, which adds more hours |
-| Release knowledge held by two people | Cannot take leave during a release week; recruitment risk | Informal "do not both be away" rule |
-| No rollback path | Incidents are resolved by fixing forward under pressure | A senior engineer stays online after every deploy |
+| Good operators promoted to supervisor with no training | They learn by asking, and problems wait for someone who knows | A few days of shadowing, if the shift plan allows it |
+| Training days cancelled because nobody can leave the line | The same course is booked and moved several times a year | Waiting for a quiet week |
+| Two experienced supervisors carry everything | They cover extra shifts and cannot take leave together | Informal "do not both be away" rule |
+| Night shift is left out of training | The people with the least support on site get the least training | Asking them to come in on a day off |
 
 ## Trigger events
 
-- A defect reaches invoicing or dispatch and is discussed above the CTO.
-- One of the two release engineers resigns or is visibly being recruited.
-- A large shipper makes an uptime or delivery commitment part of a renewal.
-- A peak season is approaching and the release freeze is being planned early.
+- A new shift, line, or plant has an opening date and no supervisors ready for it.
+- One of the two experienced supervisors resigns or announces retirement.
+- A customer audit or complaint names shift handover as the cause.
+- The same training day has been cancelled for the third time.
 
 ## Buying committee
 
-CTO or Head of Platform decides and usually holds the budget. The finance director
-signs above a threshold. The engineers who run releases today are the users and can
-quietly block a change they were not consulted on.
+The operations director decides and usually holds the budget. The CFO signs above a
+threshold. The production manager lives with the rota and can quietly block a
+programme they were not consulted on. HR organises it and often supplies the internal
+coach.
 
 ## Objections
 
-- "We could do this ourselves in a quieter quarter." They have said this for two
-  quarters, and the quiet quarter does not arrive.
-- "Our platform is unusual." The dispatch domain is; the release process is not.
-- "We tried a consultancy and got a document." Reasonable, and the reason two
-  releases are run together rather than handed over.
+- "We'll do it when it's quieter." They have said this for several quarters, and the
+  quiet week does not arrive.
+- "Our plant is different." The product is; the reason training gets cancelled is not.
+- "We sent people on a course and nothing changed." Reasonable, and the reason
+  practice happens on the client's own floor.
 
 ## Anti-fit signals
 
-No in-house engineering team, a platform rewrite planned in the same quarter, or a
-buyer who wants seats filled rather than a process changed.
+Shifts that run short of people every week, a plant closure planned in the same
+quarter, or a buyer who wants a certificate rather than a trained supervisor.
 
 ## Notes
 

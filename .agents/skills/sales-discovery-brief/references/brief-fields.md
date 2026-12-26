@@ -34,8 +34,8 @@ sounds like the buyer's internal conversation reads as understanding rather than
 pitching.
 
 ```markdown
-> "Every release takes a week of manual regression and we still ship bugs to
-> production. My team is spending Fridays on it instead of the new platform."
+> "We have cancelled supervisor training three times this year because nobody can
+> leave the line. My two best people spend their shifts answering questions."
 ```
 
 If there is no quote — an RFP with no call, for example — say so plainly and use
@@ -54,8 +54,8 @@ and then in a negotiation.
 ## `## Desired outcome`
 
 What they want to be true when the work is done, in their terms. Not your
-deliverables. "Releases go out on Tuesday without a war room" is an outcome;
-"CI/CD pipeline implementation" is a deliverable.
+deliverables. "A new supervisor can run the night shift alone" is an outcome;
+"six training modules" is a deliverable.
 
 ## `## Decision process`
 
@@ -66,8 +66,8 @@ procurement, security review, board approval, a pilot.
 | Role | Name | Part in the decision |
 |------|------|----------------------|
 | Economic buyer | unknown | Signs; not yet met |
-| Champion | Anna (CTO) | Ran the first call, wants this solved |
-| Blocker | unknown | Security review mentioned, process unclear |
+| Champion | Anna (Operations Director) | Ran the first call, wants this solved |
+| Blocker | unknown | Works council approval mentioned, process unclear |
 ```
 
 `unknown` in this table is useful information. An opportunity where the economic
@@ -113,11 +113,11 @@ output:
 
 ```yaml
 ---
-account: northwind-logistics
+account: northwind-packaging
 account_public: false
-service: platform-migration
-icp: mid-market-logistics
-persona: cto-mid-market
+service: supervisor-training
+icp: mid-market-manufacturing
+persona: operations-director-mid-market-manufacturing
 source: inbound
 opened: 2026-07-25
 updated: 2026-07-25

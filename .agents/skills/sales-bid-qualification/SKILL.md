@@ -69,7 +69,7 @@ Then append the reasoning to the brief body under `## Qualification`:
 Decision: `conditional`
 Condition: Economic buyer joins the next call before we invest proposal time.
 
-Fit met: mid-market manufacturer, platform migration is our core service,
+Fit met: mid-market manufacturer, supervisor training is our core service,
 champion has budget authority for pilots.
 Anti-fit triggered: no economic buyer contact yet (ICP anti-fit: "buying process
 runs entirely through a technical champion").

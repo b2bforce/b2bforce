@@ -32,10 +32,10 @@ File naming and output paths for B2BForce skills + workspace.
 | AI visibility run | `workspace/intelligence/ai-visibility/runs/{YYYY-MM-DD}/{prompt-slug}.md` | One file per prompt per batch, all engines inside |
 | Placement target | `workspace/marketing/placements/{domain}.md` | `placements/clutch.co.md` |
 | Prospecting sequence | `workspace/sales/prospecting/{service}--{icp}--{persona}--{campaign-slug}.md` | Email sequence — separate from social drafts |
-| Proof record | `workspace/firm/proof/{slug}.md` | `proof/northwind-release-automation.md` |
+| Proof record | `workspace/firm/proof/{slug}.md` | `proof/northwind-supervisor-programme.md` |
 | Positioning record | `workspace/firm/positioning/{scope}.md` | `positioning/all.md`, `positioning/seo-retainer.md`, `positioning/performance.md` |
-| Opportunity | `workspace/sales/opportunities/{account}--{service}--{YYYY-MM}/` | `opportunities/acme-industrial--platform-migration--2026-07/` |
-| Client account | `workspace/clients/{slug}/` | `clients/northwind-logistics/!_account.md` |
+| Opportunity | `workspace/sales/opportunities/{account}--{service}--{YYYY-MM}/` | `opportunities/acme-industrial--supervisor-training--2026-07/` |
+| Client account | `workspace/clients/{slug}/` | `clients/northwind-packaging/!_account.md` |
 | QBR | `workspace/clients/{slug}/qbr/{YYYY}-Q{N}.md` | `qbr/2026-Q4.md` |
 | Client health report | `workspace/clients/reports/{YYYY-MM-DD}-health.md` | `reports/2026-12-01-health.md` |
 | PDCA area | `workspace/pdca/{area}/` | `pdca/content-to-pipeline/README.md` |
@@ -388,25 +388,25 @@ place a client outcome may be recorded, and the only source skills may cite from
 See the Proof Gate in `AGENTS.md` for the rules that read these fields.
 
 Flat folder; the filename is the index. Slug on the result, not just the client:
-`northwind-release-automation`, not `northwind`.
+`northwind-supervisor-programme`, not `northwind`.
 
 ```yaml
 ---
-client: northwind-logistics       # slug, or an approved anonymized label
+client: northwind-packaging       # slug, or an approved anonymized label
 client_public: false              # may the client be named?
 quote_approved: false             # may a quote be reproduced?
 usable_publicly: false            # may this appear in public material?
-service: platform-migration
-icp: mid-market-logistics
+service: supervisor-training
+icp: mid-market-manufacturing
 engagement_type: project          # project | retainer
-period: 2025-03..2025-09
+period: 2025-10..2026-02
 cross_brand: false                # multi-brand only: may sibling brands cite this?
 metrics:
-  - { label: "Deployment lead time", before: "6 weeks", after: "4 days", verified: true }
+  - { label: "Average days until a new supervisor runs a shift alone", before: "85", after: "36", verified: true }
 reference_call_ok: false
 source_opportunity:               # set when created from a won opportunity
-created: 2025-10-01
-updated: 2025-10-01
+created: 2026-04-08
+updated: 2026-04-08
 ---
 ```
 
@@ -476,9 +476,9 @@ goes stale. `!_account.md` carries `services` and links to the opportunities ins
 
 ```yaml
 ---
-client: northwind-logistics
-services: [platform-migration]     # slugs from workspace/firm/services/
-                                   # multi-brand: qualified form, e.g. [brand-a/platform-migration]
+client: northwind-packaging
+services: [supervisor-training]    # slugs from workspace/firm/services/
+                                   # multi-brand: qualified form, e.g. [brand-a/supervisor-training]
 # brands: [brand-a, brand-b]       # multi-brand only: every brand selling to this client
 engagement_type: retainer          # retainer | project | mixed
 start_date: 2026-08-17
@@ -487,8 +487,8 @@ mrr_band: 5-10k                    # a band, never an exact figure
 health: green                      # green | amber | red
 health_reason: Both quarters delivered against the success definition.
 contacts:
-  - { name: "Anna Kowalska", role: "CTO", type: economic_buyer }
-  - { name: "Piotr Lis", role: "Head of Platform", type: user }
+  - { name: "Anna Kowalska", role: "Operations Director", type: economic_buyer }
+  - { name: "Piotr Lis", role: "Production Manager", type: user }
 referenceable: true                # true | false | pending
 status: active                     # active | paused | ended
 reviewed_at: 2026-12-01            # required while active

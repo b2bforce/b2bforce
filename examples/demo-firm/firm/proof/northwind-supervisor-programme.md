@@ -1,54 +1,69 @@
 ---
 fixture: true
-client: northwind-logistics
+client: northwind-packaging
 client_public: true
 quote_approved: true
 usable_publicly: true
-service: platform-migration
-icp: mid-market-logistics
+service: supervisor-training
+icp: mid-market-manufacturing
 engagement_type: project
 period: 2025-10..2026-02
 metrics:
-  - { label: "Deployment lead time", before: "6 weeks", after: "4 days", verified: true }
-  - { label: "Services with automated regression", before: "0 of 9", after: "9 of 9", verified: true }
-  - { label: "Weekend release windows per quarter", before: "3", after: "0", verified: true }
+  - { label: "Shift supervisors who completed the programme", before: "0 of 24", after: "24 of 24", verified: true }
+  - { label: "Planned supervisor training sessions cancelled per quarter", before: "9", after: "1", verified: true }
+  - { label: "Average days until a new supervisor runs a shift alone", before: "85", after: "36", verified: true }
 reference_call_ok: true
 source_opportunity:
-created: 2026-03-02
-updated: 2026-07-08
+created: 2026-04-08
+updated: 2026-04-08
 ---
 
-# Release automation for the Northwind freight platform
+# Supervisor programme at Northwind's main plant
 
 This record was created in `backfill` mode: the engagement predates this repo, so
 there is no opportunity folder behind it.
 
 ## Situation
 
-Northwind shipped its freight platform once a month over a weekend. Two engineers
-ran a manual regression pass across 9 services on Friday, the team fixed what the
-pass found on Saturday, and the deploy happened Sunday evening to keep Monday's
-dispatch load clear.
+Northwind Packaging has about 420 employees. Its main plant runs three shifts with 24
+shift supervisors, all promoted from the line and none trained for the job. In the
+third quarter of 2025 Northwind planned 12 supervisor training sessions and cancelled
+9, because nobody could leave the line. Two experienced supervisors answered most of
+everyone else's questions.
 
 ## What we did
 
-Baseline of the current process with timings, automated regression for the rating,
-invoicing, and dispatch services first, then the remaining six. Deploy pipeline with
-staged rollout and one-command rollback. Two supervised releases run with their
-team, then the manual weekend pass was formally retired.
+Floor walk on all three shifts, then a rota with named cover and spare slots. Six
+modules in 90-minute sessions, for groups of two or three from the same shift, nights
+included. Practice on the floor between sessions. Ewa Zielińska, Northwind's HR and
+training coordinator, sat in, then co-led, and has led the sessions herself since
+March 2026.
 
 ## What changed
 
-Deployment lead time went from 6 weeks to 4 days. All 9 services run regression on
-every pull request. The weekend release window has not been used since February.
+All 24 supervisors completed the six modules by the end of February. In the first
+quarter of 2026 Northwind planned 27 sessions, 18 in the programme and 9 follow-up
+sessions led by Ewa, and cancelled 1. A session held in its spare slot counts as held.
+None of the 9 cancelled in 2025 was made up in the same quarter. New supervisors were
+signed off to run a shift alone after 36 days on average, down from 85.
 
-All three metrics above were confirmed by Anna Kowalska in the 2026-Q2 review, from
-Northwind's own CI and deployment records.
+The averages come from small groups: four supervisors promoted in the year before the
+programme, and three promoted in November 2025, who replaced leavers and are among the
+24. Those three were signed off partway through the six modules. Days run from the
+promotion date to the production manager's sign-off.
+
+Anna Kowalska confirmed all three metrics at the closing review on 8 April 2026, from
+Northwind's own training calendar and shift sign-off sheets.
+
+## What this record does not show
+
+Northwind did not measure an effect on output or scrap, so no claim about either may
+cite this record.
 
 ## Approved quote
 
-> "We stopped planning releases around public holidays."
-> — Anna Kowalska, CTO, Northwind Logistics
+> "We stopped planning training around quiet weeks that never came."
+> — Anna Kowalska, Operations Director, Northwind Packaging
 
 ## Permissions
 

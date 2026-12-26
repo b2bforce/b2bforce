@@ -117,17 +117,17 @@ client whose quarter went badly is how a recoverable account becomes a lost one.
 
 ```yaml
 ---
-client: northwind-logistics
+client: northwind-packaging
 period: 2026-Q4
 success_definition_status: on_track   # on_track | at_risk | not_measurable_yet
 commitments_delivered: 3
 commitments_missed: 1
 health: green                          # green | amber | red
-expansion_ask: release-automation      # service slug, or: skipped
+expansion_ask: team-lead-training      # service slug, or: skipped
 expansion_ask_skipped_reason:
 referral_ask: made                     # made | skipped
 referral_ask_skipped_reason:
-proof_refs: [northwind-release-automation]
+proof_refs: [northwind-supervisor-programme]
 next_review: 2027-01-15
 generated: 2026-12-18
 ---

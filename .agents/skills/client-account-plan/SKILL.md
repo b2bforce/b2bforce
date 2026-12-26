@@ -108,9 +108,9 @@ Renewal risk, concentration risk, unaddressed criteria from `onboarding.md`, sta
 
 ```yaml
 ---
-client: northwind-logistics
-services_current: [platform-migration]
-services_candidate: [release-automation, observability-retainer]
+client: northwind-packaging
+services_current: [supervisor-training]
+services_candidate: [team-lead-training, coach-support-retainer]
 committee_mapped: 3
 single_threaded: false
 renewal_date: 2027-08-16

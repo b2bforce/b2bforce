@@ -1,96 +1,100 @@
 ---
 fixture: true
-label: Platform migration and release automation
+label: Shift supervisor training programme
 service_type: project
-source_url: https://example.com/ferrymark/platform-migration
-target_icps: [mid-market-logistics]
+source_url: https://example.com/ferrymark/supervisor-training
+target_icps: [mid-market-manufacturing]
 owner: founder
 reviewed_at: 2026-07-01
 ---
 
-# Platform migration and release automation
+# Shift supervisor training programme
 
 ## Main problem
 
-A logistics platform that ships once a month, over a weekend, with a manual
-regression pass. The release process consumes senior capacity, blocks the roadmap,
-and depends on two people personally.
+Good operators are promoted to shift supervisor with no training for the job.
+Training days are planned and then cancelled, because nobody can leave the line. Two
+experienced supervisors end up carrying everyone else's problems as well as their
+own.
 
 ## Job to be done
 
-Move the client from a manual, weekend-bound release to an automated pipeline their
-own engineers run on a weekday slot.
+Train the supervisors a plant already has, on the shifts they already work, and leave
+the client with its own coach who can train the next one.
 
 ## Expected outcomes
 
-- Releases on a fixed weekday slot with no scheduled overtime.
-- Regression running automatically on every pull request.
-- Rollback a single engineer can trigger without a runbook.
-- The engineers who hold the process today stop being the constraint.
+- Every shift supervisor completes the programme without a line stopping for it.
+- Sessions that have to move are held in a spare slot instead of being cancelled.
+- A new supervisor has a dated path to running a shift alone.
+- The client's own coach runs the programme after we leave.
 
-We do not promise a defect-rate percentage. It depends on how the client's team
-writes code after we leave, and a number we cannot control is not an outcome to
-sell.
+We do not promise an output or scrap percentage. Both depend on orders, machines, and
+staffing as well as on supervisors, and a number we cannot control is not an outcome
+to sell.
 
 ## Process
 
-1. Baseline and risk map — instrument the current process before changing it.
-2. Automated regression on the commercially critical services first.
-3. Pipeline and release mechanics, including staged rollout and rollback.
-4. Handover: two working sessions, runbook in the client's repository, manual
-   process formally retired.
+1. Floor walk and rota — on every shift, find who can cover for whom, and when.
+2. Six modules in 90-minute sessions, for groups of two or three from the same shift.
+3. Practice on the floor between sessions, observed by a coach, with feedback the
+   same day.
+4. Handover: the internal coach sits in, then co-leads, then runs sessions alone.
+
+The six modules: shift handover, stopping and restarting a line, giving a
+correction, planning cover, handling a conflict, and training a new operator.
 
 ## Deliverables
 
-Written baseline with timings, automated regression suites for the critical path,
-pipeline in the client's existing CI, two supervised production releases, runbook
-committed to the client's repository, two recorded handover sessions.
+Written baseline, session rota with named cover and spare slots, six modules for
+every supervisor in scope, one observed practice per supervisor per module, an
+internal coach who has led sessions alone, and a programme folder the client owns.
 
 ## Out of scope
 
-- Application code changes outside the release pipeline — priced separately
-  after the baseline, if the baseline shows they block the pipeline.
-- Cloud infrastructure redesign or cost optimization — we refer it.
-- On-call coverage or production incident response — we decline it; the point
-  is that the client's team owns releases.
-- Training beyond the two handover sessions — priced as a change.
+- Technical machine training for operators — the client or the machine supplier does
+  it better.
+- Recruiting supervisors or supplying interim ones — we decline both; the point is
+  that the client's own people run the shift.
+- Pay, grading, and shift-pattern design — we refer it.
+- Training beyond the supervisors named in the proposal — priced as a change.
 
 ## Client responsibilities
 
-- A named technical contact with four hours a week, from week 1.
-- Repository and CI access in week 1.
-- Pull request reviews within two working days.
+- A named internal coach with four hours a week, from week 1.
+- Access to the floor on every shift, and the current shift plan, in week 1.
+- Cover names for each session confirmed two working days before it.
 
 ## Duration
 
-6–10 weeks from access. Longer when regression starts from zero tests or the
-release path crosses more than three services.
+12–20 weeks from the first floor walk. The number of supervisors and shifts decides
+where in that range a programme lands.
 
 ## Differentiators
 
-- Two releases are run *with* the client's team rather than handed over as a
-  document. This is usually what decides whether the change holds.
-- The runbook lives in the client's repository, not ours.
-- A principal is on the engagement four days a week throughout.
+- The client's own coach leads sessions while we are still there to watch. This is
+  usually what decides whether the programme carries on.
+- Sessions go to every shift, nights included, instead of asking people to come in on
+  a day off.
+- The trainer who walks the floor in week 1 also runs the sessions and the handover.
 
 ## Fit criteria
 
-- 8–40 in-house engineers, so there is a team to hand over to.
-- An existing CI system, even a neglected one.
-- A named technical contact with four hours a week available.
-- Releases are a stated business problem, not an engineering preference.
+- 200–800 employees, two or three shifts, at least six shift supervisors.
+- An operations director who can approve cover on the shift plan.
+- Someone on staff who can become the internal coach.
+- Untrained supervisors are a stated business problem, not only an HR target.
 
 ## Anti-fit criteria
 
-- No in-house engineering team — there is nobody to hand the pipeline to.
-- The client wants seats filled rather than a process changed.
-- A platform rewrite is planned in the same quarter.
-- Release pain is a symptom of an unresolved architecture decision the client is
-  not ready to make.
+- Shifts already run short of people every week — there is no cover to plan with.
+- The client wants a one-day course or a certificate rather than a programme.
+- Nobody on staff can take over as coach.
+- A plant closure or relocation is planned in the same quarter.
 
 ## Proof points
 
-- `northwind-release-automation` — release automation for a mid-market freight
-  platform, publicly usable.
+- `northwind-supervisor-programme` — supervisor training at a three-shift packaging
+  plant, publicly usable.
 
 Cite these by slug. The numbers live in the proof records, not here.

@@ -48,9 +48,9 @@ words, with a number or an observable state in it.
 
 | Not a success definition | A success definition |
 |--------------------------|----------------------|
-| "Improve the release process" | "We ship on a weekday without anyone working a weekend" |
+| "Improve supervisor training" | "A new supervisor runs a shift alone within six weeks" |
 | "Better reporting" | "I can answer the board's cost-per-lead question without asking the agency" |
-| "Migrate the platform" | "Dispatch stays up through the migration weekend and no invoice is wrong" |
+| "Get the new shift ready" | "The third shift opens on 5 October with its own supervisors and nobody borrowed from days" |
 
 Rules:
 
@@ -101,11 +101,11 @@ Flag anyone named in the proposal that the firm has not actually met.
 
 ```yaml
 ---
-client: northwind-logistics
-service: platform-migration
-source_opportunity: northwind--platform-migration--2026-07
+client: northwind-packaging
+service: supervisor-training
+source_opportunity: northwind-packaging--supervisor-training--2026-07
 started: 2026-08-17
-success_definition: "We ship on a weekday without anyone working a weekend."
+success_definition: "A new supervisor runs a shift alone within six weeks."
 success_definition_source: client   # client | firm_hypothesis
 day_14: 2026-08-31
 day_30: 2026-09-16
