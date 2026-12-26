@@ -6,7 +6,7 @@ Guide for AI coding assistants working in this repository.
 
 This is a **skills + workspace repo** for a **professional service firm** (Maister PSF):
 a business that sells expertise via projects and retainers — agencies, consultancies,
-dev shops, and similar B2B service providers. **Not** for product SaaS companies or
+training firms, and similar B2B service providers. **Not** for product SaaS companies or
 e-commerce.
 
 Framework: David Maister's [*Managing the Professional Service Firm*](https://en.wikipedia.org/wiki/Managing_the_Professional_Service_Firm).

@@ -9,7 +9,7 @@ Source: David Maister, [*Managing the Professional Service Firm*](https://en.wik
 - Sells **expertise and judgment of people**, not physical products.
 - Revenue from **projects, retainers, and engagements** — not product licenses or units shipped.
 - Success depends on **attracting clients**, **delivering quality work**, and **developing talent**.
-- Examples: digital agencies, software consultancies, management consulting, law firms, accounting firms, architecture studios, executive search firms, IT services providers.
+- Examples: digital agencies, management consulting, training firms, law firms, accounting firms, architecture studios, executive search firms.
 
 **Not PSFs:** e-commerce stores, product SaaS (where the product is software, not consulting), manufacturing, retail.
 

@@ -8,7 +8,7 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Support](https://img.shields.io/badge/support-b2bforce.ai-blueviolet.svg)](https://www.b2bforce.ai)
 
-_MIT · the repo is the product_
+_MIT · the method is public_
 
 [b2bforce.ai](https://www.b2bforce.ai) | [Author: Grzegorz Bartman](https://www.bartman.pl) | [Workspace docs](docs/WORKSPACE.md)
 
@@ -16,8 +16,14 @@ _MIT · the repo is the product_
 
 # What is B2BForce?
 
-A ready-to-run set of **Agent Skills** and a **`workspace/`** built for **B2B service
-firms** — agencies, dev shops, consultancies, and similar businesses that sell
+**This is the method behind [B2BForce](https://www.b2bforce.ai).** We run inbound
+marketing for B2B service firms with AI agents, and these are the rules they follow: how
+they research buyers' questions, write content, check facts, and measure results. Read
+it to see [how we work](https://www.b2bforce.ai/en/our-method/), or clone it and do it
+yourself.
+
+It is a ready-to-run set of **Agent Skills** and a **`workspace/`** built for **B2B service
+firms** — agencies, consultancies, training firms, and similar businesses that sell
 expertise, not a product. Clone the repo, run the agent on your data, keep the code.
 **No subscription, no vendor lock-in.**
 
@@ -34,7 +40,7 @@ in your agent with full code and data ownership.
   something that isn't wrong — it just doesn't fit. The automation creates more work,
   not less.
 - **The fix: skills written for B2B service firms.** Not adapted — purpose-built.
-  Every skill is modeled on how agencies, dev shops, and consultancies actually work:
+  Every skill is modeled on how agencies, consultancies, and training firms actually work:
   client briefs, project scopes, billing cycles, handoff docs.
 
 ## Who it's for
@@ -43,8 +49,8 @@ B2B service firms, **1–50 people**. You sell expertise, win on reputation, del
 through people, and grow on client relationships. Good fits:
 
 - Agencies — marketing, creative, growth
-- Software and dev shops
 - Consultancies and advisory firms
+- Training and recruitment firms
 - Law, accounting, and tax firms
 - Design and product studios
 - Solo operators and fractional execs
@@ -94,7 +100,7 @@ Content type rules: [docs/content-generation.md](docs/content-generation.md)
 ## Quickstart
 
 **Step 0** — See what it produces: [`examples/demo-firm/`](examples/demo-firm/) is a
-fictional consultancy carried through one full engagement — positioning, ICP, a blog
+fictional training firm carried through one full engagement — positioning, ICP, a blog
 draft, discovery, proposal, the win, the client account, a QBR, and a closed PDCA
 cycle. It reads in five minutes and costs nothing. Start with
 [examples/README.md](examples/README.md). If your firm sells under **more than one
@@ -185,24 +191,25 @@ See `examples/demo-group/` and the Brand Scope Gate in [AGENTS.md](AGENTS.md).
 **Can I contribute?** Yes — MIT-licensed and public. See [CONTRIBUTING.md](CONTRIBUTING.md)
 and run `./validate-skills.sh` before submitting skill changes.
 
-## Commercial
+## Want us to run it for you?
 
-The repo is free — clone it and run it yourself. If you want it installed, tuned, or
-extended into something custom, that's optional paid work:
+The method is free. What we sell is the work: every week someone has to pick the topic,
+talk to your expert, check the draft, fix the website, and follow up on enquiries.
 
-- **Set up for you** — cloned into your git, firm interview run, API keys wired, handed back working
-- **Skills tuned to your firm** — adapted to your services and process; new skills for your CRM, industry, or in-house tools
-- **Split across repos** — per team, practice, or client, so history and access stay clean
-- **Served over MCP** — skills and workspace exposed to any LLM chat (ChatGPT, claude.ai, Cursor) with per-person access control
+- **[Inbound marketing audit](https://www.b2bforce.ai/en/inbound-audit/)** — in
+  5 business days we find where your firm loses enquiries and give you a 90-day plan.
+- **[Ongoing inbound](https://www.b2bforce.ai/en/ongoing-inbound/)** — content, LinkedIn,
+  and a first reply to enquiries every month. You approve everything before it goes live.
 
-Tell us what you need and we'll scope it: [contact@b2bforce.ai](mailto:contact@b2bforce.ai)
+Questions: [contact@b2bforce.ai](mailto:contact@b2bforce.ai). Details:
+[docs/services.md](docs/services.md)
 
 ## Resources
 
-- [B2BForce](https://www.b2bforce.ai) — implementation services
+- [B2BForce](https://www.b2bforce.ai) — inbound marketing for B2B service firms
 - [Grzegorz Bartman](https://www.bartman.pl) — author of B2BForce
 - [Maister PSF (Wikipedia)](https://en.wikipedia.org/wiki/Managing_the_Professional_Service_Firm)
 - [docs/WORKSPACE.md](docs/WORKSPACE.md) — file naming conventions
 - [docs/content-generation.md](docs/content-generation.md) — content types, prompts, skill split
 - [SECURITY.md](SECURITY.md) — secrets and sensitive workspace data
-- [docs/services.md](docs/services.md) — paid implementation offerings
+- [docs/services.md](docs/services.md) — what we do for clients
