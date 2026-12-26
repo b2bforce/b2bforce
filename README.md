@@ -45,8 +45,8 @@ in your agent with full code and data ownership.
 
 ## Who it's for
 
-B2B service firms, **1–50 people**. You sell expertise, win on reputation, deliver
-through people, and grow on client relationships. Good fits:
+B2B service firms. You sell expertise, win on reputation, deliver through people, and
+grow on client relationships. Good fits:
 
 - Agencies — marketing, creative, growth
 - Consultancies and advisory firms
@@ -55,7 +55,7 @@ through people, and grow on client relationships. Good fits:
 - Design and product studios
 - Solo operators and fractional execs
 
-For larger organizations, multi-team setups, stricter governance, or production
+For multi-team setups, stricter governance, or production
 agent operations across many users and systems, this repo can still be useful as
 a skills/workspace foundation — but it is worth considering a more structured
 agent platform and implementation approach, such as
