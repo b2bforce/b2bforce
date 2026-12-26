@@ -195,6 +195,10 @@ Rules:
    of truth for the `pipeline` metric pack. Win rate becomes a `grep`, not an
    estimate.
 
+6. **Paid ads** — the brief has a `source_ref` that starts with `google-ads/`: append the
+   dated result to that run's `## Later outcomes`, also when the deal was lost. It is the
+   only edit a closed run accepts, and the only way to learn whether ads paid.
+
 ## Workflow
 
 1. Pick the mode.
@@ -237,4 +241,5 @@ Rules:
 | `client-onboarding` | A win becomes an account — run it next |
 | `client-qbr` | Where confirmed results arrive that `fill` mode needs |
 | `client-health-review` | Reports every proof stub still empty |
+| `marketing-google-ads-review` | Adds up which ad runs led to won work |
 | `firm-pdca-cycle` | Turns recorded outcomes into a measured win rate |

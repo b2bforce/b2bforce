@@ -92,6 +92,16 @@ be public — that is your call, made once, up front.
   scraped responses that include credentials.
 - Remove sensitive snippets before committing snapshots or reports.
 
+## Google Ads
+
+- `workspace/marketing/ads/` holds budgets, margins, and close rates. Add it to
+  `.gitignore` in a public repo, like the folders above.
+- Raw exports stay in `tmp/`. People type names and phone numbers into search boxes;
+  remove them before a search term goes into a run file.
+- No names, emails, phone numbers, or click IDs of people who enquired.
+  `scripts/validate-google-ads.sh` rejects email addresses, phone numbers with a country
+  code, and Google click IDs; it cannot recognise a name.
+
 ## Prospecting
 
 - Review outbound copy before sending.

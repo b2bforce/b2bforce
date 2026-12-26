@@ -65,6 +65,7 @@ Available in this repo:
 | `scripts/validate-content-draft.sh` | Draft structure and length |
 | `scripts/validate-content-ideas.sh` | Idea backlog integrity |
 | `scripts/validate-content-readiness.sh` | Firm, service, ICP, persona gates |
+| `scripts/validate-google-ads.sh` | Ad runs: approval before launch, spend under the cap, totals that add up |
 | `scripts/validate-pdca-cycle.sh` | Cycle file structure |
 | `./validate-skills.sh` | Skill definitions |
 

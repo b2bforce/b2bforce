@@ -16,7 +16,7 @@ _MIT · the method is public_
 
 # What is B2BForce?
 
-**This is the method behind [B2BForce](https://www.b2bforce.ai).** We run inbound
+**This is the method behind [B2BForce](https://www.b2bforce.ai).** We run
 marketing for B2B service firms with AI agents, and these are the rules they follow: how
 they research buyers' questions, write content, check facts, and measure results. Read
 it to see [how we work](https://www.b2bforce.ai/en/our-method/), or clone it and do it
@@ -68,7 +68,7 @@ context every skill reads before it runs:
 
 | Folder | Job | What it does |
 |--------|-----|--------------|
-| `marketing/` | **Get known** | Define your ideal client; generate blog posts, case studies, LinkedIn/X posts, and SEO landing pages — output to your repo, not someone else's cloud |
+| `marketing/` | **Get known** | Define your ideal client; generate blog posts, case studies, LinkedIn/X posts, and SEO landing pages; test Google Ads with a spending cap and a written record of every run — output to your repo, not someone else's cloud |
 | `sales/` | **Win clients** | Prospecting, discovery briefs, bid/no-bid calls, proposals with enforced scope boundaries, and win-loss records that make your win rate computable |
 | `clients/` | **Keep and grow them** | Won accounts: a written definition of what success means, day 14/30/90 checkpoints for the window where most churn happens, expansion plans, QBRs, and a portfolio health sweep |
 | `intelligence/` | **Watch the market** | Track competitors, snapshots, changes, and weekly digests as repo files — plus whether ChatGPT, Claude, Gemini, and Perplexity actually name your firm when a buyer asks |
@@ -82,10 +82,11 @@ Maister's point is that delivered quality *is* the marketing engine — which is
 `sales/` stops at the win and `clients/` picks it up there. `pdca/` cuts across all of
 them, and is where you find out whether any of it worked.
 
-Plus **38 Agent Skills** — firm context, competitor monitoring & discovery, weekly intel
+Plus **40 Agent Skills** — firm context, competitor monitoring & discovery, weekly intel
 reports, answer-engine visibility tracking, company/service/ICP setup, positioning per firm, department, or service, content ideas,
 4 content draft types, sourced claims with four independent review passes (factcheck,
-consistency, deslop, fresh-reader test), SEO research, GEO placement, landing page pipelines, prospecting,
+consistency, deslop, fresh-reader test), SEO research, GEO placement, landing page
+pipelines, Google Ads from the first go/no-go to recorded learnings, prospecting,
 a discovery → proposal → win-loss pipeline, client onboarding through QBRs and portfolio
 health, a PDCA measurement loop, and 4 tool wrappers (Firecrawl, DataForSEO, Exa,
 WeasyPrint for print-ready PDFs).
@@ -196,17 +197,18 @@ and run `./validate-skills.sh` before submitting skill changes.
 The method is free. What we sell is the work: every week someone has to pick the topic,
 talk to your expert, check the draft, fix the website, and follow up on enquiries.
 
-- **[Inbound marketing audit](https://www.b2bforce.ai/en/inbound-audit/)** — in
+- **[Marketing audit](https://www.b2bforce.ai/en/marketing-audit/)** — in
   5 business days we find where your firm loses enquiries and give you a 90-day plan.
-- **[Ongoing inbound](https://www.b2bforce.ai/en/ongoing-inbound/)** — content, LinkedIn,
-  and a first reply to enquiries every month. You approve everything before it goes live.
+- **[Ongoing marketing](https://www.b2bforce.ai/en/ongoing-marketing/)** — content, LinkedIn,
+  Google Ads when they make sense, and a first reply to enquiries every month. You
+  approve everything before it goes live.
 
 Questions: [contact@b2bforce.ai](mailto:contact@b2bforce.ai). Details:
 [docs/services.md](docs/services.md)
 
 ## Resources
 
-- [B2BForce](https://www.b2bforce.ai) — inbound marketing for B2B service firms
+- [B2BForce](https://www.b2bforce.ai) — marketing with AI for B2B service firms
 - [Grzegorz Bartman](https://www.bartman.pl) — author of B2BForce
 - [Maister PSF (Wikipedia)](https://en.wikipedia.org/wiki/Managing_the_Professional_Service_Firm)
 - [docs/WORKSPACE.md](docs/WORKSPACE.md) — file naming conventions

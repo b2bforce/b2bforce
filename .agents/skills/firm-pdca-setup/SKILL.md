@@ -84,6 +84,7 @@ Full definitions, directions, and workspace bindings:
 | `content` | Publishing throughput, draft quality gate pass rate, buyer-question coverage | Nothing beyond this repo — **the only pack that works on a fresh clone** |
 | `pipeline` | Fit calls, proposals sent, win rate, pipeline value | A sales pipeline the firm records somewhere |
 | `visibility` | Answer-engine citation rate, share of answer, placements earned | An AI-visibility monitoring habit |
+| `paid_search` | Qualified enquiries from Google Ads and their cost, wrong searches, won work | At least one campaign folder in `marketing/ads/google/` |
 | `retention` | Net revenue retention, logo churn, expansion share, referenceable clients | A client record and renewal dates |
 | `delivery` | On-time delivery, out-of-scope hours, written success definitions | Engagement records |
 

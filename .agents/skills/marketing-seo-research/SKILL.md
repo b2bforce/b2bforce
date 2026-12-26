@@ -132,6 +132,7 @@ EXA_API_KEY=        # or Perplexity — AI keyword fallback
 | `marketing-content-ideas` | Attach target keywords to ideas |
 | `marketing-content-blog-post` | Consume SEO context in blog drafts |
 | `marketing-service-page` | Consume SEO context in standalone service pages |
+| `marketing-google-ads` | Uses the same keyword research to decide which searches are worth paying for |
 | `intel-ai-visibility` | The same buyer intent measured in answer engines instead of SERPs |
 | `firm-context` | Industry + target location |
 

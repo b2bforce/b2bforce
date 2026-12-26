@@ -164,7 +164,7 @@ days_since() {
 # multi-brand. A brand home is firm/brands/{slug}/ with !_brand.md inside; it
 # also holds the brand's definitional entities (services/, icp/ with personas/,
 # proof/, channels/, positioning/), while working pipelines (content, opportunities,
-# prospecting, AI visibility, placements, landing pages) stay in their Maister
+# prospecting, AI visibility, placements, landing pages, ads) stay in their Maister
 # areas under a {brand}/ segment. See the Brand Scope Gate in AGENTS.md and the
 # path map in docs/WORKSPACE.md.
 
@@ -278,7 +278,7 @@ resolve_ref() {
 # multi-brand mode; working pipelines stay in their Maister areas under a
 # {brand}/ segment.
 #
-#   entity_dir {services|icp|personas|proof|channels|positioning|ideas|drafts|opportunities|prospecting|ai-visibility|placements|landing-pages} [brand]
+#   entity_dir {services|icp|personas|proof|channels|positioning|ideas|drafts|opportunities|prospecting|ai-visibility|placements|landing-pages|google-ads} [brand]
 entity_dir() {
   local kind="$1" brand="${2:-}"
   local in_brand=""
@@ -313,6 +313,7 @@ entity_dir() {
     ai-visibility) echo "${WS}/intelligence/ai-visibility/${segment}" ;;
     placements) echo "${WS}/marketing/placements/${segment}" ;;
     landing-pages) echo "${WS}/marketing/landing-pages/${segment}" ;;
+    google-ads) echo "${WS}/marketing/ads/google/${segment}" ;;
     *) return 1 ;;
   esac
 }

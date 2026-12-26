@@ -31,6 +31,9 @@ File naming and output paths for B2BForce skills + workspace.
 | AI visibility panel | `workspace/intelligence/ai-visibility/!_prompts.md` | Versioned prompt panel, max 30 active |
 | AI visibility run | `workspace/intelligence/ai-visibility/runs/{YYYY-MM-DD}/{prompt-slug}.md` | One file per prompt per batch, all engines inside |
 | Placement target | `workspace/marketing/placements/{domain}.md` | `placements/clutch.co.md` |
+| Google Ads campaign | `workspace/marketing/ads/google/{campaign}/` | `ads/google/it-support-search/campaign.md` |
+| Google Ads run | `workspace/marketing/ads/google/{campaign}/runs/run-{NN}--{slug}.md` | `runs/run-01--first-test.md` |
+| Google Ads learnings | `workspace/marketing/ads/google/learnings.md` | One per account, read before every run |
 | Prospecting sequence | `workspace/sales/prospecting/{service}--{icp}--{persona}--{campaign-slug}.md` | Email sequence — separate from social drafts |
 | Proof record | `workspace/firm/proof/{slug}.md` | `proof/northwind-supervisor-programme.md` |
 | Positioning record | `workspace/firm/positioning/{scope}.md` | `positioning/all.md`, `positioning/seo-retainer.md`, `positioning/performance.md` |
@@ -63,6 +66,7 @@ market-side paths gain a `{brand}/` segment directly under the entity root:
 | Content draft | `workspace/marketing/content/{brand}/drafts/{type}/{slug}.md` |
 | Service page | `workspace/marketing/landing-pages/{brand}/{slug}/page.md` |
 | Placement target | `workspace/marketing/placements/{brand}/{domain}.md` |
+| Google Ads | `workspace/marketing/ads/google/{brand}/…` (learnings and campaigns per brand) |
 | Prospecting sequence | `workspace/sales/prospecting/{brand}/{service}--{icp}--{persona}--{campaign-slug}.md` |
 | Opportunity | `workspace/sales/opportunities/{brand}/{account}--{service}--{YYYY-MM}/` |
 | AI visibility | `workspace/intelligence/ai-visibility/{brand}/…` (panel, runs, rollup per brand) |
@@ -145,8 +149,8 @@ Body: what this person owns, at most a few lines.
 This is an **assignment registry, never a PSA**: `rate`, `hours`, `utilization`,
 `capacity`, `salary`, and `cost` are rejected by the validator — the same guard as
 exact money in `workspace/clients/`. Once any person file exists, every `owner:`
-in `marketing/placements/`, `marketing/channels/`, service files, positioning
-records, and PDCA area READMEs must be a person slug. Validated by `scripts/validate-brands.sh`.
+in `marketing/placements/`, `marketing/channels/`, `marketing/ads/`, service files,
+positioning records, and PDCA area READMEs must be a person slug. Validated by `scripts/validate-brands.sh`.
 
 ## Worked example
 
@@ -302,6 +306,33 @@ workspace/marketing/landing-pages/{slug}/
 └── competitor-research.md
 ```
 
+## Google Ads folder
+
+```text
+workspace/marketing/ads/google/
+├── learnings.md                 # numbered rules from closed runs; read before every run
+└── {campaign}/                  # one service, one campaign
+    ├── campaign.md              # go/no-go with inputs and sources, settings, tracking, stop conditions
+    ├── keywords.md              # keywords and negatives; rows are paused, never deleted
+    ├── ads.md                   # every ad version with character counts and claim sources
+    └── runs/run-{NN}--{slug}.md # plan, approval, results, conclusions, decision
+```
+
+A **run** is one approved budget and one period with one question. The file starts as the
+plan and ends as the record: hypothesis and decision rules are written before launch,
+results and conclusions after. A closed run is not edited, except for appended lines
+under `## Later outcomes`, because a B2B client may sign months after the click.
+
+Raw CSV exports go to `tmp/google-ads/`, which is gitignored: search terms can contain
+personal names. The run file holds the tables that matter.
+
+An enquiry from an ad becomes an opportunity with
+`source_ref: google-ads/{campaign}/run-{NN}` in `!_discovery.md`. That one field connects
+spend with won work.
+
+Schemas for all files: `marketing-google-ads`, `references/file-templates.md`. Rules:
+Paid Ads Gate in `AGENTS.md`. Validated by `scripts/validate-google-ads.sh`.
+
 ## Positioning record
 
 `workspace/firm/positioning/{scope}.md` — one positioning statement: for whom, in
@@ -445,6 +476,10 @@ second document drifts from the first, and the client only reads one of them.
 
 `bid_decision` is stored in `!_discovery.md` frontmatter rather than its own file,
 for the same reason.
+
+`source` in `!_discovery.md` says which kind of channel the enquiry came through.
+`source_ref` is optional and names the exact origin when there is a file for it, such as
+`google-ads/it-support-search/run-01`.
 
 This folder is a record of decisions, not a CRM. One file per stage, each with a
 decision and a reason. No pipeline stages, forecasts, probability weights, or

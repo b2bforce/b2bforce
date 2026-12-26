@@ -8,7 +8,7 @@ to git — it is your firm's workspace, not throwaway output.
 | Folder | Maister dimension | Contents |
 |--------|-------------------|----------|
 | `firm/` | Identity | Company profile, service definitions, verified client proof |
-| `marketing/` | Visible expertise | ICP, content ideas, drafts, landing pages |
+| `marketing/` | Visible expertise | ICP, content ideas, drafts, landing pages, Google Ads runs |
 | `sales/` | Client development — winning work | Prospecting sequences, opportunities, proposals, outcomes |
 | `clients/` | Client relationships and service quality | Won accounts: onboarding, account plans, QBRs, health reports |
 | `intelligence/` | Market awareness | Competitor profiles, weekly reports |

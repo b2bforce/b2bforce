@@ -27,7 +27,7 @@ scripts/demo-check.sh     # every workspace gate, against both demos in examples
 
 All skills must pass before merge. If you change a workspace artifact format, also
 run the matching validator in `scripts/` (content readiness, content ideas, content
-draft, proposal, client account, PDCA cycle).
+draft, proposal, client account, Google Ads, PDCA cycle).
 
 **Changing a file schema or a validator means updating `examples/demo-firm/` (and
 `examples/demo-group/` for anything brand-related) in the same pull request.**

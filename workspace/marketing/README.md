@@ -1,6 +1,6 @@
 # Marketing
 
-*Visible expertise* — positioning, ICP, content, and landing pages (Maister).
+*Visible expertise* — positioning, ICP, content, landing pages, and paid search (Maister).
 
 | Subfolder | Purpose |
 |-----------|---------|
@@ -13,6 +13,7 @@
 | `landing-pages/` | Standalone service pages from brief/service/URL + optional SERP |
 | `placements/` | Third-party surfaces answer engines cite — one file per domain, with a status and an owner |
 | `seo/` | Keyword research per topic |
+| `ads/google/` | Google Ads: one folder per campaign, one file per run, and the learnings every run reads first |
 
 ## ICP first
 
@@ -59,3 +60,11 @@ turns that into this folder.
 The on-site half is the answer-first opening rule in
 [docs/content-generation.md](../../docs/content-generation.md), which every long-form
 draft follows.
+
+## Paid search
+
+`ads/google/` buys the searches that `seo/` and content cannot reach yet. Start with
+`marketing-google-ads`: it checks whether the service can pay for its clicks at all, and
+"not yet" is a common and useful answer. A human approves the budget and launches;
+`marketing-google-ads-review` records what the money taught. Rules: Paid Ads Gate in
+[AGENTS.md](../../AGENTS.md).

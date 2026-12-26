@@ -5,7 +5,7 @@ website: https://example.com/ferrymark
 industry: Shop-floor leadership training for manufacturers
 headcount: 14
 content_language: en
-updated: 2026-07-20
+updated: 2026-10-23
 ---
 
 # Firm Profile — Ferrymark Training
@@ -39,6 +39,10 @@ Manufacturers in the EU with 200–800 employees and two or three shifts. Primar
 Referrals from delivered engagements first, then inbound from the blog, then
 conference conversations. Outbound is a small share and we treat it as the weakest
 channel rather than the default one.
+
+Since 31 August 2026 we also test Google Ads for one service in two countries. The first
+run brought one qualified enquiry, so it is a test and not yet a channel. Records:
+`marketing/ads/google/`.
 
 ## Delivery model
 

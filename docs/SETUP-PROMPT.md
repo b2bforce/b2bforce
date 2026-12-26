@@ -35,7 +35,7 @@ Please:
 - [ ] Content language(s): en / de / pl / other
 - [ ] Which workflows matter most? (pick: monitoring, AI visibility, ICP, content
       ideas, content generation, prospecting, proposals, client retention, landing
-      pages, measurement, JSON import)
+      pages, Google Ads, measurement, JSON import)
 - [ ] Will this repo ever be public or shared outside the firm? (decides whether
       client proof, proposals, and client accounts get committed or gitignored —
       see SECURITY.md)
@@ -83,8 +83,8 @@ STOP after Step 1 — wait for my answers before continuing.
 - [ ] If I gave client results: write them to workspace/firm/proof/ with
       `sales-outcome-log` in backfill mode, flags false unless I approved otherwise
 - [ ] If I said this repo may be public: add workspace/firm/proof/,
-      workspace/sales/opportunities/, and workspace/clients/ to .gitignore before
-      writing anything into them
+      workspace/sales/opportunities/, workspace/clients/, and workspace/marketing/ads/
+      to .gitignore before writing anything into them
 - [ ] If I named active clients: create workspace/clients/{slug}/!_account.md for
       each with `client-onboarding`, then tell me which ones have no written success
       definition. Do not invent one — ask me, or mark it as needing the next call.
@@ -96,6 +96,9 @@ STOP after Step 1 — wait for my answers before continuing.
       for ONE service and ONE ICP only, 10-15 prompts, derived from my service and ICP
       files. Tell me the estimated cost before running a batch, and label the first
       batch a baseline — not a trend
+- [ ] If Google Ads selected: do not plan a campaign yet. Check that the service has an
+      ICP, a page of its own, and someone who answers enquiries, then suggest
+      `marketing-google-ads`, which starts with a go / no-go
 - [ ] If measurement selected: suggest `firm-pdca-setup` for one area only, using
       the `content` metric pack unless I named a source of truth for another pack
 - [ ] Delete ./tmp/b2bforce-setup-tasks.md

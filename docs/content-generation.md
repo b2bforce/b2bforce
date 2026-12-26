@@ -12,6 +12,10 @@ workspace paths.
 | **Brief/service → service page** | New standalone service page from text, service file, URL, and optional SERP competitors | `marketing-service-page` | `workspace/marketing/landing-pages/{slug}/` |
 | **Idea → prospecting** | Content idea type `prospecting_sequence` | `sales-prospecting-sequence` | `workspace/sales/prospecting/` |
 
+Google Ads text is not a content type either: `marketing-google-ads` writes it into
+`workspace/marketing/ads/google/{campaign}/ads.md`, under the Paid Ads Gate in
+`AGENTS.md`.
+
 Service pages are **not** the same workflow as blog posts. The standalone
 service-page pipeline can use service context, a brief, a URL, SEO phrases, and
 optional SERP/competitor research. `landing_page` ideas are service-page

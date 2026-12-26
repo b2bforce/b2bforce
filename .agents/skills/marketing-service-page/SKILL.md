@@ -116,3 +116,4 @@ Optionally create content idea stub with `content_type: landing_page`, `buying_s
 | Skill | When |
 |-------|------|
 | `marketing-service` | Create/enrich service context first |
+| `marketing-google-ads` | Sends paid clicks to this page; the page has to repeat the ad's promise in its first screen |

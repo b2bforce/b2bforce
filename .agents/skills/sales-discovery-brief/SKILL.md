@@ -70,6 +70,7 @@ service: supervisor-training
 icp: mid-market-manufacturing
 persona: operations-director-mid-market-manufacturing
 source: inbound | referral | outbound | rfp | existing_client
+source_ref:                     # optional: exact origin, e.g. google-ads/{campaign}/run-01
 opened: 2026-07-25
 updated: 2026-07-25
 budget_signal: unknown          # stated | range_hinted | unknown | no_budget

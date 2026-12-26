@@ -20,6 +20,11 @@ Keep these values exact — `sales-bid-qualification` and
 different rate than cold outbound, and a firm that treats every lead the same
 over-invests in the weakest channel.
 
+`source_ref` is optional and more exact. Fill it when the enquiry came from something that
+has a file: a Google Ads run is `google-ads/{campaign}/run-{NN}`, taken from the hidden
+form field or the answer to "How did you find us?" Months later it is the only way to
+know which run brought the client. Leave it empty rather than guess.
+
 ## `## Situation`
 
 Two or three sentences of context: what the company does, why they are looking

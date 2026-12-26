@@ -71,6 +71,27 @@ Notes:
   the number. A single run is not evidence.
 - Keep the prompt set stable across cycles or the numbers are not comparable.
 
+## `paid_search`
+
+Needs at least one approved run from `marketing-google-ads`. The run files are the source;
+do not copy their tables into the cycle.
+
+| Metric | Unit | Direction | Role | Source |
+|--------|------|-----------|------|--------|
+| Won engagement value from ads | currency | higher_is_better | outcome | `outcome.md` of opportunities whose brief has a `google-ads/` `source_ref` |
+| Qualified enquiries from ads | count | higher_is_better | outcome | `qualified_enquiries` in the run files |
+| Cost per qualified enquiry | currency | lower_is_better | leading | `spend` ÷ `qualified_enquiries` over closed runs; target is the ceiling in `campaign.md` |
+| Wrong-search share of visible spend | % | lower_is_better | leading | Search term tables in the run files |
+| Weekly checks done vs due | count | higher_is_better | output | `## Weekly checks` in the run files |
+
+Notes:
+
+- Fast cadence is monthly, not weekly. At a few enquiries a month a weekly number is noise.
+- A run can `stop` by its own stop conditions at any time, because that protects money.
+  Ending or scaling the channel as a whole is a PDCA decision and needs the quarterly check.
+- With zero qualified enquiries the cost per qualified enquiry does not exist. Write `N/D`
+  and the spend.
+
 ## `retention`
 
 | Metric | Unit | Direction | Role | Source |

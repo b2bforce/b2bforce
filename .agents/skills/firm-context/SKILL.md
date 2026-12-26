@@ -25,7 +25,7 @@ Hub skill for B2BForce. Establishes who the firm is before any other workflow ru
 
 ## Before You Start
 
-1. Read [docs/SETUP-PROMPT.md](../../docs/SETUP-PROMPT.md) for full bootstrap flow.
+1. Read [docs/SETUP-PROMPT.md](../../../docs/SETUP-PROMPT.md) for full bootstrap flow.
 2. Use `workspace/firm/profile.md` as the primary context file.
 
 ## Workflow
@@ -105,7 +105,8 @@ Brand Scope Gate in `AGENTS.md`; this skill only executes them.
      `firm/brands/{brand}/positioning/`.
    - `git mv` the working pipelines into `{brand}/` segments in place:
      `marketing/content/` (`ideas/`, `drafts/`), `marketing/landing-pages/`,
-     `marketing/placements/`, `sales/prospecting/`, `sales/opportunities/`,
+     `marketing/placements/`, `marketing/ads/google/`, `sales/prospecting/`,
+     `sales/opportunities/`,
      and `intelligence/ai-visibility/`.
    - Frontmatter stays untouched: bare slugs now resolve within the artifact's
      brand. Do **not** add `brand:` fields to brand-scoped artifacts — the

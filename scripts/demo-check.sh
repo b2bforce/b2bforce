@@ -148,6 +148,7 @@ run_check "${FIRM_TMP}" "proposal" bash scripts/validate-proposal.sh \
 run_check "${FIRM_TMP}" "client account" bash scripts/validate-account.sh
 run_check "${FIRM_TMP}" "pdca cycle" bash scripts/validate-pdca-cycle.sh \
   "${FIRM_TMP}/pdca/content-to-pipeline/cycles/2026-W29--buyer-question-coverage.md"
+run_check "${FIRM_TMP}" "google ads (closed run, running run, learnings)" bash scripts/validate-google-ads.sh
 run_check "${FIRM_TMP}" "brands (single-brand mode)" bash scripts/validate-brands.sh
 run_check "${FIRM_TMP}" "positioning (firm-wide all.md)" bash scripts/validate-positioning.sh
 

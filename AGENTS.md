@@ -20,7 +20,7 @@ Framework: David Maister's [*Managing the Professional Service Firm*](https://en
 ├── .claude/skills/           # Symlink → .agents/skills (Claude Code)
 ├── workspace/                # Operational artifacts (committed)
 │   ├── firm/                 # Your company profile, brands, services, verified client proof
-│   ├── marketing/            # ICP, content, landing pages
+│   ├── marketing/            # ICP, content, landing pages, Google Ads campaigns
 │   ├── sales/                # Prospecting, opportunities, proposals, outcomes
 │   ├── clients/              # Won accounts — onboarding, account plans, QBRs, health
 │   ├── intelligence/         # Competitors, snapshots, changes, reports, AI visibility
@@ -139,7 +139,8 @@ more mean **multi-brand**, and three rules apply on top:
    `…/channels/`, and `…/positioning/`; nothing else belongs there. **Working pipelines stay in their
    Maister areas** under a `{brand}/` segment directly beneath the entity root:
    `marketing/content/{brand}/`, `marketing/landing-pages/{brand}/`,
-   `marketing/placements/{brand}/`, `sales/prospecting/{brand}/`,
+   `marketing/placements/{brand}/`, `marketing/ads/google/{brand}/`,
+   `sales/prospecting/{brand}/`,
    `sales/opportunities/{brand}/`, `intelligence/ai-visibility/{brand}/`.
    The path is the **only** source of a brand-scoped artifact's brand — never
    repeat it in frontmatter, because the copy is what drifts.
@@ -186,7 +187,7 @@ restate them in skills.
 registry, useful in both modes and near-mandatory in multi-brand, where one
 marketing or sales team serves several brands. Each person declares `functions`
 and `brands` (`all`, or a list). Once any person file exists, `owner:` fields in
-placements, channels, services, positioning records, and PDCA areas must resolve to a person slug — checked by
+placements, channels, services, ad campaigns, positioning records, and PDCA areas must resolve to a person slug — checked by
 `scripts/validate-brands.sh`. The registry holds assignments only: rates, hours,
 utilization, capacity, and salary are rejected, the same line this repo draws
 against ledger data in `workspace/clients/`. Schema: `docs/WORKSPACE.md`.
@@ -313,6 +314,35 @@ scripts/validate-content-draft.sh --reviewed {draft-path}
 
 Treat a non-zero exit as a hard stop. Keep these checks in the script; do not
 restate them in skills.
+
+## Paid Ads Gate
+
+Applies to `marketing-google-ads` and `marketing-google-ads-review`. Ads are the only
+workflow here that spends the firm's money by itself once it is switched on.
+
+- **An agent never spends.** It never publishes, enables, or changes anything in an ad
+  account, even when a connected tool allows it. It prepares files; a human builds the
+  campaign and presses Publish.
+- **A named human approves** budget, keywords, ads, and launch before each run, and again
+  when one of them changes.
+- **Every run has a cap, an end date, and stop conditions**, written before launch.
+- **No tested tracking, no launch.** No page for the service, no launch.
+- **Claims in ads are public claims.** Client results come from proof records with
+  `usable_publicly: true`; everything else comes from the service file.
+- **The result is a qualified enquiry**, counted by the firm and later matched with
+  `outcome.md` through `source_ref`. Clicks and form submissions are not results.
+- **Small numbers get no verdict.** Every conclusion states its evidence and its strength.
+- **Every run reads `learnings.md` first.** Closed runs, including failed ones, are kept
+  and not edited.
+- **No personal data** of people who enquired: no names, emails, phone numbers, or click
+  IDs in the ads folder.
+
+```bash
+scripts/validate-google-ads.sh [workspace/marketing/ads/google/{campaign}]
+```
+
+Treat a non-zero exit as a hard stop, before approval and before closing a run. Keep
+these checks in the script; do not restate them in skills.
 
 ## Proposal Gate
 
@@ -511,6 +541,15 @@ Run workflows exactly as documented in each skill.
 | `marketing-seo-research` | Keyword research + target keyword + SEO context |
 | `marketing-geo-placement` | Cited domains → ranked backlog of third-party surfaces to get onto |
 
+### Marketing — paid search
+
+Rules: Paid Ads Gate.
+
+| Skill | Purpose |
+|-------|---------|
+| `marketing-google-ads` | Go / no-go for one service, then keywords, ads, tracking, and an approved run file; a human launches |
+| `marketing-google-ads-review` | Weekly check, results from CSV exports, conclusions with their strength, learnings, next change |
+
 ### Marketing — content review
 
 Shared across content types; rules in `docs/content-generation.md`, "Review passes".
@@ -587,6 +626,8 @@ See [docs/content-generation.md](docs/content-generation.md) for per-type rules.
 - Content drafts → type-specific subfolder under `content/drafts/` (blog, linkedin, x, case-studies);
   long-form drafts carry `{slug}.sources.md` and `{slug}.review.md` beside them
 - Standalone landing pages → `workspace/marketing/landing-pages/{slug}/`
+- Google Ads → `workspace/marketing/ads/google/` (`learnings.md`, and per campaign
+  `campaign.md`, `keywords.md`, `ads.md`, `runs/run-{NN}--{slug}.md`)
 - Prospecting → `workspace/sales/prospecting/`
 - Client proof → `workspace/firm/proof/{slug}.md`
 - Opportunity → `workspace/sales/opportunities/{account}--{service}--{YYYY-MM}/`

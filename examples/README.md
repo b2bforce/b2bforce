@@ -78,6 +78,18 @@ Reading them in order is the fastest way to understand how the folders connect.
 
 `evals.md` and `errors.md` in the PDCA area complete that folder's required shape.
 
+Then read the ads test. It starts where the files above stop: they show the firm on
+20 July 2026, the ads run from 24 August to the first days of November.
+
+| # | File | Skill that writes it | What to notice |
+|---|------|---------------------|----------------|
+| 19 | `marketing/ads/google/supervisor-training-search/campaign.md` | `marketing-google-ads` | The go/no-go passes in the expected case and fails in the worse one, and says so |
+| 20 | `…/keywords.md`, `…/ads.md` | `marketing-google-ads` | A paused keyword stays in the table; every ad line has a character count and a claim source |
+| 21 | `…/runs/run-01--first-test.md` | both ads skills | Decision rules dated before launch; 912.40 EUR for one qualified enquiry, recorded without excuses |
+| 22 | `sales/opportunities/coldbrook-components--…/!_discovery.md` | `sales-discovery-brief` | `source_ref` ties the enquiry to the run that paid for it |
+| 23 | `marketing/ads/google/learnings.md` | `marketing-google-ads-review` | Four rules, each with its evidence and strength |
+| 24 | `…/runs/run-02--in-house-keywords.md` | `marketing-google-ads` | Still running. Names each learning it uses and changes one thing |
+
 ## What the demo is deliberately showing
 
 - **A stub next to a filled record.** Item 12 is empty on purpose. A win produces a
@@ -94,6 +106,12 @@ Reading them in order is the fastest way to understand how the folders connect.
 - **A metric that cannot be measured.** The PDCA area leaves the outcome metric
   `waiting` and the cycle's outcome row `N/D`, because no source of truth exists yet.
   Missing data is not success.
+- **An ads test that did not prove anything about profit.** Run 01 spent 912.40 EUR of a
+  980 EUR cap and brought 157 clicks, 5 enquiries, and 1 qualified one. The keyword the
+  plan relied on attracted people looking for a personal certificate, and three weekly
+  checks were missed while 53% of the visible spend went to such searches. The file calls
+  the evidence on profit `weak` and the evidence on searches `direct`, and run 02 is built
+  on the second.
 - **A planning error, named as one.** Two of three planned drafts never started
   because the ideas behind them did not exist. The cycle closes `change`, not "try
   harder".
