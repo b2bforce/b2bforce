@@ -16,7 +16,7 @@ on your own. It comes with a 30-day money-back guarantee.
 
 ## Ongoing inbound
 
-Every month we research buyers' questions, write 4 pieces of content and 8 LinkedIn
+Every month we research buyers' questions, write 12 pieces of content and 12 LinkedIn
 posts, fix the website and the form, prepare the first reply to enquiries, and report on
 the results. Nothing is published without the client's approval.
 
