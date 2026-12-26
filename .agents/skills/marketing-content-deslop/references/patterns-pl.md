@@ -5,7 +5,7 @@ tekstów generowanych przez modele. Rozbudowujesz ją po przeglądzie prawdziweg
 tekstu: nowy wzorzec dopisujesz z przykładem, z którego wyszedł.
 
 Siła (w raporcie `strong` / `weak`): **mocny** = flaguj przy pierwszym wystąpieniu; **słaby** = flaguj przy 2+
-wystąpieniach na 300 słów albo w skupisku. Polska wersja reguł stop-slop: strona
+wystąpieniach na 300 słów albo w skupisku. Strona
 bierna i przysłówki są w polszczyźnie naturalne, więc to sygnały, nie zakazy.
 
 ## O. Otwarcia i rozbiegi

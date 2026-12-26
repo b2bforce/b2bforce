@@ -1,9 +1,5 @@
 # AI patterns in English prose
 
-Written in our own words, grouped after humanizer (blader/humanizer, MIT), stop-slop
-(hardikpandya/stop-slop, MIT), Wikipedia "Signs of AI writing" and the banned-language
-idea from Sentry's blog guide (Apache 2.0). See `CREDITS.md`.
-
 Strength: **strong** = flag on first sighting; **weak** = flag at 2+ per 300 words or
 in a cluster.
 

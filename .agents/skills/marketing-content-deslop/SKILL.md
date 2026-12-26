@@ -110,5 +110,3 @@ sentence. Set `deslop: pass|revise` and `deslop_score: {total}` in the frontmatt
 
 Passes with a total of at least 35/50, **and** zero `strong` patterns, **and** (in
 rewrite) no fact differences.
-
-Sources and licenses: [references/CREDITS.md](references/CREDITS.md).

@@ -17,9 +17,7 @@ Thin wrapper around [WeasyPrint](https://weasyprint.org) — turns a Markdown fi
 `workspace/` into a PDF a client can receive. Other skills call this instead of
 describing PDF generation themselves.
 
-Modeled on the pattern in
-[netresearch/markdown-to-pdf-skill](https://github.com/netresearch/markdown-to-pdf-skill):
-brand-neutral default stylesheet, overridable with `--css`.
+The default stylesheet is brand-neutral. Override it with `--css`.
 
 ## Requirements
 

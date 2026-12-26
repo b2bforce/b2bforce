@@ -1,7 +1,6 @@
 # Scoring 5 × 10
 
-Five dimensions, each 1–10. Threshold: **35/50**. Dimensions after stop-slop (MIT);
-the anchors are our own. The score describes the text, not the number of findings:
+Five dimensions, each 1–10. Threshold: **35/50**. The score describes the text, not the number of findings:
 one strong punchline in a short text can cost more than three weak words in a long one.
 
 | Dimension | Question | 3 | 6 | 9 |
